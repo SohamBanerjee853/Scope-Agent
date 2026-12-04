@@ -1,5 +1,9 @@
 # Scope
 
+> **Status: hackathon prototype.** Built for Agents, Everywhere, the AI Tinkerers
+> global hackathon with OpenAI (September 2026). It does not yet work reliably end
+> to end, so read this repo as a design sketch.
+
 Scope adds bounded permission review to your existing coding agent. A human can
 approve a narrow command scope with a finite budget; matching requests reuse it
 until expiry or revocation. Dangerous T3 commands, including every `git push`,
